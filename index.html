@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journally - Berita Terkini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>JOURNALLY</h1>
+    <p>Inspirasi & Berita Harian Anda</p>
+</header>
+
+<div class="container">
+    <!-- Kolom Utama -->
+    <main>
+        <!-- Widget Cuaca -->
+        <section class="weather-card" id="weatherWidget" style="cursor: pointer;">
+            <div class="weather-info">
+                <strong>Jakarta, Indonesia</strong><br>
+                <span>Senin, 18 Mei 2026</span>
+            </div>
+            <div class="weather-temp">28°C ☁️</div>
+            <div class="weather-details">Kelembapan: 70% <br> Angin: 12 km/h</div>
+        </section>
+
+        <!-- Log Berita (5 Berita) -->
+        <section class="news-log">
+            <!-- Berita 1 -->
+            <article class="news-item" style="cursor: pointer;"
+                     data-title="20 Negara dengan Personel Militer Aktif Terbanyak di Dunia, Indonesia Nomor Berapa?"
+                     data-category="Politik Pertahanan"
+                     data-img="personil.jpg"
+                     data-content="Berdasarkan data kekuatan militer terbaru tahun 2026, beberapa negara Asia mendominasi daftar dengan personel militer aktif terbanyak di dunia. Indonesia sendiri masuk dalam jajaran yang diperhitungkan di Asia Tenggara dengan total personel aktif yang terus diperkuat melalui modernisasi alutsista. Posisi pertama masih ditempati oleh negara dengan populasi besar seperti China dan India, disusul oleh Amerika Serikat. Detail lengkap mengenai peringkat Indonesia berada di urutan ke-13 secara global dengan kesiapan tempur yang optimal.">
+                <img src="personil.jpg" alt="Berita 1">
+                <div class="news-content">
+                    <h3>20 Negara dengan Personel Militer Aktif Terbanyak di Dunia, Indonesia Nomor Berapa?</h3>
+                    <p>Lantas, mana saja negara dengan tentara aktif terbanyak tersebut?</p>
+                    <small>10 Menit yang lalu | Politik Pertahanan</small>
+                </div>
+            </article>
+
+            <!-- Berita 2 -->
+            <article class="news-item" style="cursor: pointer;"
+                     data-title="Evakuasi Penumpang Kapal Wabah Hantavirus di Tenerife Berlangsung Ketat, Ini Prosesnya"
+                     data-category="Kesehatan"
+                     data-img="hanta.jpg"
+                     data-content="Spanyol mulai mengevakuasi penumpang kapal pesiar MV Hondius yang terdampak wabah hantavirus setelah kapal tersebut berlabuh di perairan dekat Tenerife, Kepulauan Canary pada Minggu (10/5/2026). Tim medis dengan pakaian dekontaminasi lengkap (APD) diturunkan ke dermaga untuk memeriksa satu per satu penumpang. Penumpang yang menunjukkan gejala demam tinggi dan gangguan pernapasan langsung dilarikan ke ruang isolasi rumah sakit setempat, sementara sisanya dikarantina di dalam fasilitas pelabuhan yang dijaga ketat oleh otoritas keamanan.">
+                <img src="hanta.jpg" alt="Berita 2">
+                <div class="news-content">
+                    <h3>Evakuasi Penumpang Kapal Wabah Hantavirus di Tenerife Berlangsung Ketat, Ini Prosesnya</h3>
+                    <p>Spanyol mulai mengevakuasi penumpang kapal pesiar MV Hondius yang terdampak wabah hantavirus...</p>
+                    <small>2 Jam yang lalu | Kesehatan</small>
+                </div>
+            </article>
+
+            <!-- Berita 3 -->
+            <article class="news-item" style="cursor: pointer;"
+                     data-title="Resep Sehat Mingguan"
+                     data-category="Lifestyle"
+                     data-img="hidup.jpg"
+                     data-content="Mengatur pola makan sehat tidak berarti Anda harus tersiksa menahan lapar. Kuncinya ada pada konsep 'Clean Eating' dan pemenuhan nutrisi makro yang seimbang. Minggu ini, kami merekomendasikan menu padat nutrisi tinggi serat seperti salad quinoa dengan dada ayam panggang, serta pemanfaatan smoothie hijau di pagi hari untuk detoksifikasi alami. Pastikan hidrasi tubuh terjaga dengan mengonsumsi air putih minimal 2,5 liter per hari untuk menjaga metabolisme tetap prima.">
+                <img src="hidup.jpg" alt="Berita 3">
+                <div class="news-content">
+                    <h3>Resep Sehat Mingguan</h3>
+                    <p>Bagaimana cara mengatur pola makan tanpa harus merasa tersiksa...</p>
+                    <small>5 Jam yang lalu | Lifestyle</small>
+                </div>
+            </article>
+
+            <!-- Berita 4 -->
+            <article class="news-item" style="cursor: pointer;"
+                     data-title="Ekonomi Digital Melejit"
+                     data-category="Bisnis"
+                     data-img="ekonomi.jpg"
+                     data-content="Laporan finansial kuartal pertama tahun 2026 menunjukkan kenaikan transaksi digital yang sangat signifikan di kawasan Asia Tenggara, menembus angka double-digit. Lonjakan ini didorong oleh integrasi sistem pembayaran QR lintas negara (Cross-Border QR) yang semakin seamless dan adopsi teknologi berbasis AI oleh UMKM lokal. Para analis memprediksi tren ini akan terus melesat hingga akhir tahun, mentransformasi peta bisnis konvensional menuju ekosistem yang sepenuhnya interaktif.">
+                <img src="ekonomi.jpg" alt="Berita 4">
+                <div class="news-content">
+                    <h3>Ekonomi Digital Melejit</h3>
+                    <p>Laporan terbaru menunjukkan kenaikan signifikan transaksi digital di Asia...</p>
+                    <small>Kemarin | Bisnis</small>
+                </div>
+            </article>
+
+            <!-- Berita 5 -->
+            <article class="news-item" style="cursor: pointer;"
+                     data-title="Seni Fotografi Minimalis"
+                     data-category="Kreatif"
+                     data-img="foto.jpg"
+                     data-content="Fotografi minimalis berfokus pada kekuatan ruang kosong (negative space) dan satu objek utama yang kuat. Untuk menciptakan karya yang dramatis, manfaatkan pencahayaan alami (golden hour) dan cari garis-garis geometris yang tegas di sekitar Anda. Jangan takut membiarkan sebagian besar frame Anda kosong, karena di situlah letak keindahan dan fokus utama cerita yang ingin Anda sampaikan kepada penikmat foto Anda.">
+                <img src="foto.jpg" alt="Berita 5">
+                <div class="news-content">
+                    <h3>Seni Fotografi Minimalis</h3>
+                    <p>Tips memotret objek sederhana menjadi karya seni yang luar biasa...</p>
+                    <small>Kemarin | Kreatif</small>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Sidebar Buku Gratis -->
+    <aside>
+        <div class="sidebar-books">
+            <h2 class="sidebar-title">📚 Buku Gratis</h2>
+            <p class="sidebar-subtitle">Edisi Mingguan</p>
+            
+            <div class="book-item">
+                <span class="book-badge">E-Book</span>
+                <img src="bumi.jpg" alt="Buku 1">
+                <h4>Bumi</h4>
+                <p>Petualangan Trio Klan di dunia paralel</p>
+                <button class="btn-download">Download</button>
+            </div>
+
+            <div class="book-item">
+                <span class="book-badge">PDF</span>
+                <img src="alke.jpg" alt="Buku 2">
+                <h4>Alkemis</h4>
+                <p>Petualangan sang alkemis</p>
+                <button class="btn-download">Download</button>
+            </div>
+
+            <div class="book-item">
+                <span class="book-badge">E-Book</span>
+                <img src="teka.jpg" alt="Buku 3">
+                <h4>Teka Teki Rumah Aneh</h4>
+                <p>Teka teki pembunuhan dan tradisi keluarga yang kelam.</p>
+                <button class="btn-download">Download</button>
+            </div>
+        </div>
+    </aside>
+</div>
+
+<!-- ELEMEN MODAL (POP-UP INFORMASI) -->
+<div id="infoModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <span id="modalCategory" class="book-badge" style="margin-bottom: 15px;">Kategori</span>
+        <h2 id="modalTitle" style="color: var(--secondary); margin-top: 10px;">Judul Informasi</h2>
+        <img id="modalImg" src="" alt="Gambar Detail" style="width:100%; max-height:350px; object-fit:cover; border-radius:10px; margin: 15px 0; display:none;">
+        <p id="modalFullContent" style="line-height: 1.8; opacity: 0.9; font-size: 1.05rem;">Isi informasi lengkap akan muncul di sini...</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 My Journal - All Rights Reserved</p>
+</footer>
+
+<!-- Hubungkan ke file script.js -->
+<script src="script.js"></script>
+</body>
+</html>

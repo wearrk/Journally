@@ -1,0 +1,312 @@
+:root {
+    --primary: #0a192f;        
+    --secondary: #ffcc00;      
+    --accent: #172a45;         
+    --text-light: #f5f5f5;     
+    --text-blue: #64ffda;      
+    --glass: rgba(23, 42, 69, 0.6); 
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--primary);
+    color: var(--text-light);
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #020c1b, var(--accent));
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 4px solid var(--secondary);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3.5rem;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: var(--secondary); 
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+header p {
+    font-weight: 300;
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    gap: 30px;
+}
+
+/* Weather Widget */
+.weather-card {
+    background: var(--glass);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border: 1px solid #1e3a8a; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(5px);
+}
+
+.weather-temp {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--secondary); 
+}
+
+/* News Section */
+.news-log {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.news-item {
+    display: flex;
+    background: var(--accent); 
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #233554;
+}
+
+.news-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+.news-item img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+.news-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.news-content h3 {
+    margin-top: 0;
+
+    margin-bottom: 10px;
+    color: #ffffff; 
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
+
+.news-item:hover .news-content h3 {
+    color: var(--secondary); 
+}
+
+.news-content p {
+    margin: 0 0 15px 0;
+    opacity: 0.8;
+    font-size: 0.95rem;
+}
+
+.news-content small {
+    color: var(--text-blue); 
+    font-weight: bold;
+}
+
+/* Sidebar Books */
+.sidebar-books {
+    background: var(--accent);
+    padding: 25px;
+    border-radius: 15px;
+    position: sticky;
+    top: 20px;
+    border-top: 5px solid var(--secondary); 
+}
+
+.sidebar-title {
+    color: var(--secondary);
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.sidebar-subtitle {
+    text-align: center;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+    opacity: 0.6;
+}
+
+.book-item {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px dashed #233554;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.book-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.book-badge {
+    background: #1e3a8a; 
+    color: var(--secondary); 
+    font-size: 0.7rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: inline-block;
+    font-weight: bold;
+    border: 1px solid var(--secondary);
+}
+
+.book-item img {
+    width: 120px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.book-item h4 {
+    margin: 5px 0;
+    font-size: 1.1rem;
+}
+
+.book-item p {
+    font-size: 0.85rem;
+    opacity: 0.7;
+    margin: 0 0 15px 0;
+}
+
+.btn-download {
+    background: transparent;
+    border: 1px solid var(--secondary);
+    color: var(--secondary);
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+    max-width: 150px;
+    font-weight: bold;
+}
+
+.btn-download:hover {
+    background: var(--secondary);
+    color: var(--primary); 
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #020c1b;
+    margin-top: 50px;
+    border-top: 1px solid #233554;
+    color: #64ffda;
+}
+
+/* ==========================================
+   FIXED STYLE: MODAL POP-UP (UKURAN PROPORSI KECIL)
+   ========================================== */
+.modal {
+    display: none; /* JavaScript yang akan mengubahnya menjadi 'flex' */
+    position: fixed;
+    z-index: 9999; /* Sangat depan */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(2, 12, 27, 0.85); 
+    backdrop-filter: blur(8px);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background-color: var(--accent);
+    border: 2px solid var(--secondary); 
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 900px; /* Dikunci agar tetap berukuran kotak sedang, tidak penuh layar */
+    max-height: 80vh; 
+    overflow-y: auto; 
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+    animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+#modalTitle {
+    font-size: 1.3rem; 
+    line-height: 1.4;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+#modalFullContent {
+    font-size: 0.95rem; 
+    line-height: 1.7;
+    opacity: 0.9;
+    color: #e0e0e0;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    color: #8892b0;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.close-btn:hover {
+    color: var(--secondary);
+}
+
+/* Responsive Tablet & HP */
+@media (max-width: 900px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar-books { position: static; }
+    .weather-card { flex-direction: column; text-align: center; gap: 15px; }
+}
+
+@media (max-width: 600px) {
+    header h1 { font-size: 2.2rem; letter-spacing: 4px; }
+    .news-item { flex-direction: column; }
+    .news-item img { width: 100%; height: 200px; }
+}
